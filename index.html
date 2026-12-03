@@ -11,18 +11,19 @@
 <meta property="og:url" content="https://scoori.com/">
 <link rel="canonical" href="https://scoori.com/">
 <link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/logo-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"Scoori Intelligence","url":"https://scoori.com","logo":"https://scoori.com/emily.png","email":"scoori@scoori.com","address":{"@type":"PostalAddress","addressLocality":"Bhubaneswar","addressRegion":"Odisha","addressCountry":"IN"}}
+{"@context":"https://schema.org","@type":"Organization","name":"Scoori Intelligence","url":"https://scoori.com","logo":"https://scoori.com/logo-icon.png","email":"scoori@scoori.com","address":{"@type":"PostalAddress","addressLocality":"Bhubaneswar","addressRegion":"Odisha","addressCountry":"IN"}}
 </script>
 <style>
   :root {
     --text: #111111; --muted: #6B7280; --line: #E8E8E8; --subtle: #F4F4F5;
     --sky: #EDF7FD; --lavender: #F0EEFA; --green: #E3F3E8; --orange: #FDF0DF;
-    --serif: "Newsreader", Georgia, "Times New Roman", serif;
-    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --serif: "Plus Jakarta Sans", var(--sans);
+    --sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
@@ -100,36 +101,66 @@
     nav a:not(.button) { display: none; }
     .contact { padding: 30px; }
   }
+
+  /* The hero card: a white card on a pale page, with the crowd bursting out of its bottom. */
+  body { background: #EEF2F7; }
+  .page { padding: 28px 20px 0; }
+  .shell { max-width: 1180px; margin: 0 auto; background: #fff; border-radius: 22px; overflow: hidden; border: 1px solid #E3E8EF; }
+  header { position: static; background: transparent; backdrop-filter: none; }
+  .bar { padding: 18px 32px; }
+  .brand { font-family: var(--serif); font-weight: 800; font-size: 22px; letter-spacing: -0.03em; }
+  .brand img { width: 32px; height: 32px; border-radius: 9px; }
+  nav a { color: var(--text); font-weight: 500; font-size: 14px; }
+  .button { font-weight: 600; }
+  .button.primary { background: #111827; border-color: #111827; }
+  .button.light { display: inline-flex; align-items: center; gap: 10px; border: 1px solid var(--line); }
+  .button.light img { width: 26px; height: 26px; border-radius: 50%; background: var(--sky); }
+  .hero { display: block; text-align: center; padding: 48px 24px 0; }
+  .hero h1 { font-family: var(--serif); font-weight: 800; font-size: clamp(38px, 5.6vw, 64px); letter-spacing: -0.035em; line-height: 1.08; margin: 0 auto 18px; color: #111827; }
+  .hero .lead { margin: 0 auto 28px; max-width: 30em; font-size: 18px; color: #1f2937; }
+  .hero .cta { justify-content: center; }
+  .crowd { display: block; width: 100%; max-width: 1060px; margin: 34px auto 0; height: auto; mix-blend-mode: multiply; filter: brightness(1.04) contrast(1.03); -webkit-mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent), linear-gradient(to bottom, transparent, #000 10%); -webkit-mask-composite: source-in; mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent), linear-gradient(to bottom, transparent, #000 10%); mask-composite: intersect; }
+  main.wrap { background: #fff; max-width: 1180px; border-radius: 22px; margin: 20px auto 28px; padding: 40px 40px 8px; border: 1px solid #E3E8EF; }
+  .platforms { justify-content: center; padding-bottom: 40px; }
+  h2 { font-weight: 800; letter-spacing: -0.03em; }
+  h2 em, h1 em { font-style: normal; }
+  @media (max-width: 760px) {
+    .bar { padding: 14px 18px; }
+    .hero { padding-top: 28px; }
+    main.wrap { padding: 28px 20px 4px; }
+    nav a.button { display: inline-block; }
+  }
 </style>
 </head>
 <body>
+<div class="page">
+<div class="shell">
 <header>
-  <div class="wrap bar">
-    <a class="brand" href="/"><img src="/emily.png" alt="">Emily</a>
+  <div class="bar">
+    <a class="brand" href="/"><img src="/logo-icon.png" alt="">Emily</a>
     <nav>
       <a href="#features">Features</a>
       <a href="#how">How it works</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
-      <a class="button small" href="https://app.scoori.com">Sign in</a>
+      <a href="https://app.scoori.com">Login</a>
+      <a class="button primary small" href="mailto:scoori@scoori.com?subject=Invite%20to%20Emily">Get an invite &rarr;</a>
     </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <div class="hero">
-    <div>
-      <h1>The AI manager<br>for <em>creators</em>.</h1>
-      <p class="lead">Emily runs the business side of being a creator - brand deals and invoices, comments and DMs, your posting plan, video edits and your media kit. You just chat with her like you would with a manager. Nothing goes out under your name without your OK.</p>
-      <div class="cta">
-        <a class="button primary" href="mailto:scoori@scoori.com?subject=Invite%20to%20Emily&body=Hi%2C%20I%27d%20like%20to%20try%20Emily.%20My%20main%20account%20is%3A%20">Request an invite</a>
-        <a class="button" href="https://app.scoori.com">Open Emily</a>
-      </div>
-      <p class="note">Invite-only while we grow. Built in Bhubaneswar, India, by Scoori Intelligence.</p>
-    </div>
-    <div class="mascot"><img src="/emily.png" alt="Emily, Scoori's AI manager for creators"></div>
+<div class="hero">
+  <h1>Your AI manager.<br>Grow your creator business.</h1>
+  <p class="lead">Brand deals, comments, posting and video edits - handled by Emily while you create. Nothing goes out without your OK.</p>
+  <div class="cta">
+    <a class="button primary" href="mailto:scoori@scoori.com?subject=Invite%20to%20Emily&body=Hi%2C%20I%27d%20like%20to%20try%20Emily.%20My%20main%20account%20is%3A%20">Request an invite &rarr;</a>
+    <a class="button light" href="#features"><img src="/emily.png" alt="">See what Emily does</a>
   </div>
+  <img class="crowd" src="/hero.jpg" alt="Creators smiling together">
+</div>
+</div>
 
+<main class="wrap">
   <div class="platforms" aria-label="Platforms Emily works with">
     <span>Instagram</span><span>YouTube</span><span>X</span><span>LinkedIn</span><span>Threads</span><span>Facebook</span><span>TikTok</span><span>Gmail</span><span>Google Calendar</span>
   </div>
@@ -313,5 +344,6 @@
     </nav>
   </footer>
 </main>
+</div>
 </body>
 </html>
